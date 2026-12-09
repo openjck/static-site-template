@@ -2,10 +2,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "npm-run-all check:*",
-    "check:biome": "biome check",
-    "check:tsc": "tsc",
-    "fix": "biome check --write",
+    "lint": "npm-run-all lint:tool:*",
+    "lint:tool:biome": "biome check",
+    "lint:tool:tsc": "tsc",
+    "lint:fix": "biome check --write",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
