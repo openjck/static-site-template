@@ -11,8 +11,8 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
-    "@openjck/biome-config": "^2.0.0",
+    "@biomejs/biome": "^2.6.12",
+    "@openjck/biome-config": "^2.2.1",
     "@types/node": "^26.6.4",
     "npm-run-all2": "^9.0.3",
     "typescript": "^7.0.2",
